@@ -1,0 +1,55 @@
+.exampleclass1 {
+  background: red; 
+  width: 100%; 
+  text-align: center;
+  padding: 5px 0;
+}
+
+.exampleclass2 {
+  font-size: 50px;
+}
+
+.exampleclass3 {
+  background: green; 
+  width: 100%; 
+  text-align: center;
+  padding: 200px 0;
+}
+
+.exampleclass4 {
+  font-size: 50px;
+}
+
+.exampleclass5 {
+  background: blue; 
+  width: 50%; 
+  float: right; 
+  text-align: center;
+  padding: 200px 0;
+}
+
+.exampleclass6 {
+  font-size: 50px;
+}
+
+.exampleclass7 {
+  background: red; 
+  width: 50%; 
+  text-align: center;
+  padding: 200px 0;
+}
+
+.exampleclass8 {
+  font-size: 50px;
+}
+
+.exampleclass9 {
+  background: orange; 
+  width: 100%; 
+  text-align: center;
+  padding: 100px 0;
+}
+
+.exampleclass10 {
+  font-size: 50px;
+}
